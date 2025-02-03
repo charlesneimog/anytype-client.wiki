@@ -1,13 +1,14 @@
 Welcome to the anytype-client wiki!
 
-
 # Install
 
-Because `anytype` API is on being, `anytype-client` is not on pip yet. Because that you install `anytype-client` using 
+Because `anytype` API is on being, `anytype-client` is not on pip yet. You need to install `anytype-client` using 
 
 ``` bash
 pip install git+https://github.com/charlesneimog/anytype-client
 ```
+
+This require `Git`.
 
 # Import 
 
@@ -38,19 +39,17 @@ After that, you are already able to create `Spaces`, `Objects`, and others.
 
 # Class and Methods
 
-`anytype-client` tries to be structured as on anytype app. For that, I use diferent class for diferent things. For now, from Anytype API, just `Spaces`, `Objects`, `Types` and `Templates` are supported (no support to `Relations` for example). You can check how to use these classes in the subpages.
-
-Got it! Here’s the documentation in the Markov block style, focusing on parameters, return, and usage:
-
----
+The `anytype-client` library is designed to mirror the structure of the Anytype app. To achieve this, I’ve created separate classes for different entities. Currently, the library supports interacting with the `Spaces`, `Objects`, `Types`, and `Templates` from the Anytype API. However, some features, like `Relations`, are not yet supported by the . You can find usage examples for each of these classes on the subpages.
 
 ## `Anytype`
 
+The `Anytype` class manages the global state of the Anytype app itself. It's important to note that objects reside within spaces. Therefore, you'll need to retrieve or create spaces using this class first and then add objects to the appropriate space.
+
 ### `auth`
 
-| **Parameters** | **Returns** |
-|----------------|-------------|
-| None           | None        |
+| **Description** | **Parameters** | **Returns** |
+|-------- |----------------|-------------|
+|Authentication for Anytype section| None           | None        |
 
 
 ```python
@@ -61,9 +60,9 @@ anytype.auth()
 
 ### `create_space`
 
-| **Parameters**                                      | **Returns**                                               |
-|-----------------------------------------------------|----------------------------------------------------------|
-| `name` (str): Name of the new space.                | `Space`: A `Space` object representing the created space. |
+| **Description** | **Parameters**                                      | **Returns**                                               |
+|-----------------|-----------------------------------------------------|----------------------------------------------------------|
+| Create a new Space you your Anytype. | `name` (str): Name of the new space.                | `Space`: A `Space` object representing the created space. |
 
 
 ```python
@@ -76,6 +75,7 @@ new_space = anytype.create_space("My New Space")
 <table>
   <thead>
     <tr>
+      <th><strong>Description</strong></th>
       <th><strong>Parameters</strong></th>
       <th><strong>Returns</strong></th>
     </tr>
@@ -104,6 +104,7 @@ spaces = anytype.get_spaces(offset=0, limit=10)
 <table>
   <thead>
     <tr>
+      <th><strong>Description</strong></th>
       <th><strong>Parameters</strong></th>
       <th><strong>Returns</strong></th>
     </tr>
@@ -125,11 +126,14 @@ results = anytype.global_search("example", offset=0, limit=10)
 ```
 ## `Space`
 
+The `Space` class allows you to create and delete objects within these spaces. In the future, it may also support editing objects within a space.
+
 ### `get_object`
 
 <table>
   <thead>
     <tr>
+      <th><strong>Description</strong></th>
       <th><strong>Parameters</strong></th>
       <th><strong>Returns</strong></th>
     </tr>
@@ -162,12 +166,14 @@ space = space.get_object("1asdk141asdk1231h23...")
 <table>
   <thead>
     <tr>
+      <th><strong>Description</strong></th>
       <th><strong>Parameters</strong></th>
       <th><strong>Returns</strong></th>
     </tr>
   </thead>
   <tbody>
     <tr>
+      <td><code>Get a list of `Object` of some `Space`</td>
       <td><ul>
         <li><code>offset</code> (int, optional): Starting index for results. Default is <code>0</code>.</li>
         <li><code>limit</code> (int, optional): Number of results to return. Default is <code>100</code>.</li>
@@ -176,6 +182,10 @@ space = space.get_object("1asdk141asdk1231h23...")
     </tr>
   </tbody>
 </table>
+
+``` py
+objects = space.get_objects(offset=0, limit=100)
+```
 
 ### `get_types`
 
