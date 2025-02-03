@@ -123,3 +123,126 @@ spaces = anytype.get_spaces(offset=0, limit=10)
 ```python
 results = anytype.global_search("example", offset=0, limit=10)
 ```
+## `Space`
+
+### `get_object`
+
+<table>
+  <thead>
+    <tr>
+      <th><strong>Parameters</strong></th>
+      <th><strong>Returns</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><ul>
+        <li><code>objectId</code> (str): ID of the object to retrieve.</li>
+        <li><code>offset</code> (int, optional): Starting index for results. Default is <code>0</code>.</li>
+        <li><code>limit</code> (int, optional): Number of results to return. Default is <code>100</code>.</li>
+      </ul></td>
+      <td><code>Object</code>: An <code>Object</code> representing the retrieved object.</td>
+    </tr>
+  </tbody>
+</table>
+
+### `get_objects`
+
+<table>
+  <thead>
+    <tr>
+      <th><strong>Parameters</strong></th>
+      <th><strong>Returns</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><ul>
+        <li><code>offset</code> (int, optional): Starting index for results. Default is <code>0</code>.</li>
+        <li><code>limit</code> (int, optional): Number of results to return. Default is <code>100</code>.</li>
+      </ul></td>
+      <td><code>list[Object]</code>: A list of <code>Object</code> objects.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3><code>get_types</code></h3>
+
+<table>
+  <thead>
+    <tr>
+      <th><strong>Parameters</strong></th>
+      <th><strong>Returns</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><ul>
+        <li><code>offset</code> (int, optional): Starting index for results. Default is <code>0</code>.</li>
+        <li><code>limit</code> (int, optional): Number of results to return. Default is <code>100</code>.</li>
+      </ul></td>
+      <td><code>list[Type]</code>: A list of <code>Type</code> objects.</td>
+    </tr>
+  </tbody>
+</table>
+
+### `get_type`
+
+<table>
+  <thead>
+    <tr>
+      <th><strong>Parameters</strong></th>
+      <th><strong>Returns</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><ul>
+        <li><code>type_name</code> (str): Name of the type to retrieve.</li>
+      </ul></td>
+      <td><code>Type</code>: A <code>Type</code> object representing the retrieved type.</td>
+    </tr>
+  </tbody>
+</table>
+
+### `search`
+
+<table>
+  <thead>
+    <tr>
+      <th><strong>Parameters</strong></th>
+      <th><strong>Returns</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><ul>
+        <li><code>query</code> (str): Search query.</li>
+        <li><code>offset</code> (int, optional): Starting index for results. Default is <code>0</code>.</li>
+        <li><code>limit</code> (int, optional): Number of results to return. Default is <code>10</code>.</li>
+      </ul></td>
+      <td><code>list[Object]</code>: A list of <code>Object</code> objects matching the search query.</td>
+    </tr>
+  </tbody>
+</table>
+
+### `create_object`
+
+<table>
+  <thead>
+    <tr>
+      <th><strong>Parameters</strong></th>
+      <th><strong>Returns</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><ul>
+        <li><code>obj</code> (<code>Object</code>): The object to create.</li>
+        <li><code>type</code> (<code>Type</code>): The type of the object being created.</li>
+      </ul></td>
+      <td><code>Object</code>: The newly created <code>Object</code>.</td>
+    </tr>
+  </tbody>
+</table>
+
