@@ -36,7 +36,7 @@ on you terminal, you will be prompt **Enter the 4 digit code:**, here you type t
 
 After that, you are already able to create `Spaces`, `Objects`, and others.
 
-### Class and Methods
+# Class and Methods
 
 `anytype-client` tries to be structured as on anytype app. For that, I use diferent class for diferent things. For now, from Anytype API, just `Spaces`, `Objects`, `Types` and `Templates` are supported (no support to `Relations` for example). You can check how to use these classes in the subpages.
 
