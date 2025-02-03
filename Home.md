@@ -146,6 +146,17 @@ results = anytype.global_search("example", offset=0, limit=10)
   </tbody>
 </table>
 
+``` 
+from anytype import Anytype
+
+any = Anytype()
+any.auth()
+
+space = any.spaces[0]
+space = space.get_object("1asdk141asdk1231h23...")
+```
+<br>
+
 ### `get_objects`
 
 <table>
@@ -166,7 +177,7 @@ results = anytype.global_search("example", offset=0, limit=10)
   </tbody>
 </table>
 
-<h3><code>get_types</code></h3>
+### `get_types`
 
 <table>
   <thead>
