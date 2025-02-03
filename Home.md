@@ -146,7 +146,7 @@ results = anytype.global_search("example", offset=0, limit=10)
   </tbody>
 </table>
 
-``` 
+``` python
 from anytype import Anytype
 
 any = Anytype()
