@@ -48,13 +48,11 @@ Got it! Here’s the documentation in the Markov block style, focusing on parame
 
 ### `auth`
 
-#### Parameters:  
-None  
+| **Parameters** | **Returns** |
+|----------------|-------------|
+| None           | None        |
 
-#### Returns:  
-None  
 
-#### Usage:  
 ```python
 anytype.auth()
 ```
@@ -63,13 +61,11 @@ anytype.auth()
 
 ### `create_space`
 
-#### Parameters:  
-- `name` (str): Name of the new space.
+| **Parameters**                                      | **Returns**                                               |
+|-----------------------------------------------------|----------------------------------------------------------|
+| `name` (str): Name of the new space.                | `Space`: A `Space` object representing the created space. |
 
-#### Returns:  
-- `Space`: A `Space` object representing the created space.
 
-#### Usage:  
 ```python
 new_space = anytype.create_space("My New Space")
 ```
@@ -77,15 +73,26 @@ new_space = anytype.create_space("My New Space")
 ---
 
 ### `get_spaces`
+<table>
+  <thead>
+    <tr>
+      <th><strong>Parameters</strong></th>
+      <th><strong>Returns</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><ul>
+        <li><code>offset</code> (int, optional): Starting index for spaces. Default is <code>0</code>.</li>
+        <li><code>limit</code> (int, optional): Number of spaces to return. Default is <code>10</code>.</li>
+      </ul></td>
+      <td><code>list[Space]</code>: A list of <code>Space</code> objects.</td>
+    </tr>
+  </tbody>
+</table>
 
-#### Parameters:  
-- `offset` (int, optional): Starting index for spaces. Default is `0`.  
-- `limit` (int, optional): Number of spaces to return. Default is `10`.  
 
-#### Returns:  
-- `list[Space]`: A list of `Space` objects.
 
-#### Usage:  
 ```python
 spaces = anytype.get_spaces(offset=0, limit=10)
 ```
@@ -94,34 +101,25 @@ spaces = anytype.get_spaces(offset=0, limit=10)
 
 ### `global_search`
 
-#### Parameters:  
-- `query` (str): Search query.  
-- `offset` (int, optional): Starting index for results. Default is `0`.  
-- `limit` (int, optional): Number of results to return. Default is `10`.  
+<table>
+  <thead>
+    <tr>
+      <th><strong>Parameters</strong></th>
+      <th><strong>Returns</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><ul>
+        <li><code>query</code> (str): Search query.</li>
+        <li><code>offset</code> (int, optional): Starting index for results. Default is <code>0</code>.</li>
+        <li><code>limit</code> (int, optional): Number of results to return. Default is <code>10</code>.</li>
+      </ul></td>
+      <td><code>list[Object]</code>: A list of <code>Object</code> objects.</td>
+    </tr>
+  </tbody>
+</table>
 
-#### Returns:  
-- `list[Object]`: A list of `Object` objects.
-
-#### Usage:  
 ```python
 results = anytype.global_search("example", offset=0, limit=10)
 ```
-
----
-<h2><code>Space</code></h2>
-<h3><code>get_object</code></h3>
-
-Parameters | Type | Description
--- | -- | --
-objectId | str | The ID of the object to retrieve.
-offset | int (optional) | Starting index for results. Default is 0.
-limit | int (optional) | Number of results to return. Default is 100.
-
-
-<h4>Usage:</h4>
-<pre><code class="language-python">anytype.auth()
-</code></pre>
-<hr>
-
-
-
