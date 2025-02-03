@@ -107,108 +107,21 @@ spaces = anytype.get_spaces(offset=0, limit=10)
 results = anytype.global_search("example", offset=0, limit=10)
 ```
 
-Here’s the documentation in the Markov block style for the `Space` class:
-
 ---
+<h2><code>Space</code></h2>
+<h3><code>get_object</code></h3>
 
-## `Space`
-
-### `get_object`
-
-#### Parameters:  
-- `objectId` (str): The ID of the object to retrieve.  
-- `offset` (int, optional): Starting index for results. Default is `0`.  
-- `limit` (int, optional): Number of results to return. Default is `100`.  
-
-#### Returns:  
-- `Object`: The `Object` associated with the given `objectId`.
-
-#### Usage:  
-```python
-obj = space.get_object("objectId")
-```
-
----
-
-### `get_objects`
-
-#### Parameters:  
-- `offset` (int, optional): Starting index for objects. Default is `0`.  
-- `limit` (int, optional): Number of objects to return. Default is `100`.  
-
-#### Returns:  
-- `list[Object]`: A list of `Object` objects.
-
-#### Usage:  
-```python
-objects = space.get_objects(offset=0, limit=100)
-```
-
----
-
-### `get_types`
-
-#### Parameters:  
-- `offset` (int, optional): Starting index for types. Default is `0`.  
-- `limit` (int, optional): Number of types to return. Default is `100`.  
-
-#### Returns:  
-- `list[Type]`: A list of `Type` objects.
-
-#### Usage:  
-```python
-types = space.get_types(offset=0, limit=100)
-```
-
----
-
-### `get_type`
-
-#### Parameters:  
-- `type_name` (str): The name of the type to retrieve.  
-
-#### Returns:  
-- `Type`: The `Type` object matching the given `type_name`.
-
-#### Usage:  
-```python
-type_obj = space.get_type("TypeName")
-```
-
----
-
-### `search`
-
-#### Parameters:  
-- `query` (str): The search query.  
-- `offset` (int, optional): Starting index for results. Default is `0`.  
-- `limit` (int, optional): Number of results to return. Default is `10`.  
-
-#### Returns:  
-- `list[Object]`: A list of `Object` objects matching the search query.
-
-#### Usage:  
-```python
-search_results = space.search("search query", offset=0, limit=10)
-```
-
----
-
-### `create_object`
-
-#### Parameters:  
-- `obj` (Object): The `Object` to be created.  
-- `type` (Type): The `Type` associated with the new object.
-
-#### Returns:  
-- `Object`: The newly created `Object`.
-
-#### Usage:  
-```python
-new_obj = space.create_object(existing_object, some_type)
-```
+Parameters | Type | Description
+-- | -- | --
+objectId | str | The ID of the object to retrieve.
+offset | int (optional) | Starting index for results. Default is 0.
+limit | int (optional) | Number of results to return. Default is 100.
 
 
+<h4>Usage:</h4>
+<pre><code class="language-python">anytype.auth()
+</code></pre>
+<hr>
 
 
 
