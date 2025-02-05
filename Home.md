@@ -2,13 +2,9 @@ Welcome to the anytype-client wiki!
 
 # Install
 
-Because `anytype` API is on being, `anytype-client` is not on pip yet. You need to install `anytype-client` using 
-
 ``` bash
-pip install git+https://github.com/charlesneimog/anytype-client
+pip install anytype-client
 ```
-
-This require `Git`.
 
 # Import 
 
@@ -27,7 +23,6 @@ from anytype import Anytype
 any = Anytype()
 any.auth()
 ```
-
 
 Anytype Desktop App **must** be running. On first `auth`, anytype will show you a code with 4 digits like this
 
